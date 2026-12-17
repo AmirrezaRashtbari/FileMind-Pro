@@ -1,0 +1,2 @@
+# FileMind Pro uses only the Python standard library at runtime.
+# Optional packaging: python -m pip install pyinstaller
